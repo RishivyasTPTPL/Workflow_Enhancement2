@@ -1,0 +1,645 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:oasis:names:tc:xliff:document:1.2 xliff-core-1.2-transitional.xsd">
+  <file datatype="xml" source-language="en-US" target-language="da-DK" original="CustomWorkflows">
+    <body>
+      <group id="body">
+        <trans-unit id="Table 1272512208 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>TT Entry</source>
+          <target>TT DK</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TT Entry - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1272512208 - Field 368050251 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Assignee</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TT Entry - Field Assignee - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1272512208 - Field 503024588 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Comments</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TT Entry - Field Comments - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1272512208 - Field 883711285 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Entry No.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TT Entry - Field Entry No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1272512208 - Field 3627118193 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Hours Spent</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TT Entry - Field Hours Spent - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1272512208 - Field 3710982960 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Posting Date</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TT Entry - Field Posting Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1272512208 - Field 2965272548 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Project Code</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TT Entry - Field Project Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1272512208 - Field 949148548 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Project ID</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TT Entry - Field Project ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1272512208 - Field 904306078 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Project Name</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TT Entry - Field Project Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1272512208 - Field 513339096 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Status</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TT Entry - Field Status - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1272512208 - Field 513339096 - Property 62802879" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Pending,Completed,Cancelled</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TT Entry - Field Status - Property OptionCaption</note>
+        </trans-unit>
+        <trans-unit id="Table 1272512208 - Field 3821670947 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Ticket ID</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TT Entry - Field Ticket ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1272512208 - Field 3167431604 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>TT Entry Status</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TT Entry - Field TT Entry Status - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1272512208 - Field 3167431604 - Property 62802879" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Open,Submitted,Approved,Rejected</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TT Entry - Field TT Entry Status - Property OptionCaption</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 371879067 - NamedType 2819615156" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Query %1 read %2 rows.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Query Practice Runner - NamedType QueryRowsReadMsg</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 146572361 - NamedType 978938917" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Enter encoded text to decode.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Text Encode Decode Mgt. - NamedType EncodedTextRequiredErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 146572361 - NamedType 1700461371" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Enter text to encode.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Text Encode Decode Mgt. - NamedType TextRequiredErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1022375007 - NamedType 1552220383" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Error caught and handled:\%1</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Try Catch Error Handling - NamedType CaughtErrorMsg</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1022375007 - NamedType 1928785968" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customer %1 does not have an email address.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Try Catch Error Handling - NamedType CustomerEmailRequiredErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1022375007 - NamedType 3951171993" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customer %1 has a valid email: %2</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Try Catch Error Handling - NamedType CustomerEmailValidMsg</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1022375007 - NamedType 824826838" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customer %1 - %2 loaded successfully.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Try Catch Error Handling - NamedType CustomerLoadedMsg</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1022375007 - NamedType 1752584451" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customer No. is required.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit TryP Catch Error Handling - NamedType CustomerNoRequiredErr</note>
+        </trans-unit>
+        <trans-unit id="Page 1844208273 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Text Encode Decode</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Text Encode Decode - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1844208273 - NamedType 3735175616" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Decoded text:\%1</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Text Encode Decode - NamedType DecodedTextMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 1844208273 - NamedType 3906509682" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Decode failed:\%1</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Text Encode Decode - NamedType DecodeFailedMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 1844208273 - NamedType 2925424626" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Encoded text:\%1</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Text Encode Decode - NamedType EncodedTextMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 1844208273 - Control 2445482498 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Text</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Text Encode Decode - Control General - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1844208273 - Control 1695210231 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the decoded plain text.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Text Encode Decode - Control DecodedText - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1844208273 - Control 1695210231 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Decoded Text</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Text Encode Decode - Control DecodedText - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1844208273 - Control 634450105 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the Base64 encoded text. You can also paste encoded text here and choose Decode.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Text Encode Decode - Control EncodedText - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1844208273 - Control 634450105 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Encoded Text</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Text Encode Decode - Control EncodedText - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1844208273 - Control 1987256405 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the plain text to encode.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Text Encode Decode - Control InputText - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1844208273 - Control 1987256405 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Input Text</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Text Encode Decode - Control InputText - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1844208273 - Action 2012248768 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Clear all text fields.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Text Encode Decode - Action ClearText - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1844208273 - Action 2012248768 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Clear</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Text Encode Decode - Action ClearText - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1844208273 - Action 3281666701 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Decode the Base64 text.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Text Encode Decode - Action DecodeEncodedText - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1844208273 - Action 3281666701 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Decode</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Text Encode Decode - Action DecodeEncodedText - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1844208273 - Action 2350185215 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Encode the input text to Base64.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Text Encode Decode - Action EncodeInputText - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1844208273 - Action 2350185215 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Encode</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Text Encode Decode - Action EncodeInputText - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1994154481 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Three Button Control</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Three Button Control - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1994154481 - Action 955925027 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Show TT Entries</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Three Button Control - Action ShowTTEntries - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1994154481 - Action 408884136 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>TT Entry</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Three Button Control - Action TTEntry - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 928505122 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Invoice - Layout</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Invoice - Layout - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 928505122 - ReportLabel 1892520685" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Amount in Words</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Invoice - Layout - ReportLabel AmountinWords_lbl</note>
+        </trans-unit>
+        <trans-unit id="Report 928505122 - ReportLabel 3968473635" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Amount</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Invoice - Layout - ReportLabel Amount_lbl</note>
+        </trans-unit>
+        <trans-unit id="Report 928505122 - ReportLabel 3146387680" size-unit="char" translate="yes" xml:space="preserve">
+          <source>BUYER</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Invoice - Layout - ReportLabel Buyer_lbl</note>
+        </trans-unit>
+        <trans-unit id="Report 928505122 - ReportLabel 2276657848" size-unit="char" translate="yes" xml:space="preserve">
+          <source>CONSIGNEE</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Invoice - Layout - ReportLabel Consignee_lbl</note>
+        </trans-unit>
+        <trans-unit id="Report 928505122 - ReportLabel 1043235310" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Currency</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Invoice - Layout - ReportLabel Currency_lbl</note>
+        </trans-unit>
+        <trans-unit id="Report 928505122 - ReportLabel 1125279829" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Description</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Invoice - Layout - ReportLabel Description_lbl</note>
+        </trans-unit>
+        <trans-unit id="Report 928505122 - ReportLabel 3485077906" size-unit="char" translate="yes" xml:space="preserve">
+          <source>EXPORTER</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Invoice - Layout - ReportLabel Exporter_lbl</note>
+        </trans-unit>
+        <trans-unit id="Report 928505122 - ReportLabel 4116172988" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Invoice Date</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Invoice - Layout - ReportLabel InvoiceDate_lbl</note>
+        </trans-unit>
+        <trans-unit id="Report 928505122 - ReportLabel 3765587480" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Invoice</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Invoice - Layout - ReportLabel Invoice_lbl</note>
+        </trans-unit>
+        <trans-unit id="Report 928505122 - ReportLabel 2325786171" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Item No.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Invoice - Layout - ReportLabel ItemNo_lbl</note>
+        </trans-unit>
+        <trans-unit id="Report 928505122 - ReportLabel 2992098370" size-unit="char" translate="yes" xml:space="preserve">
+          <source>NOTIFY</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Invoice - Layout - ReportLabel Notify_lbl</note>
+        </trans-unit>
+        <trans-unit id="Report 928505122 - ReportLabel 3851008416" size-unit="char" translate="yes" xml:space="preserve">
+          <source>of</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Invoice - Layout - ReportLabel Of_lbl</note>
+        </trans-unit>
+        <trans-unit id="Report 928505122 - ReportLabel 2791655866" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Page</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Invoice - Layout - ReportLabel Page_lbl</note>
+        </trans-unit>
+        <trans-unit id="Report 928505122 - ReportLabel 179813404" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Payment Method</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Invoice - Layout - ReportLabel PaymentMethod_lbl</note>
+        </trans-unit>
+        <trans-unit id="Report 928505122 - ReportLabel 1309907478" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Payment Terms</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Invoice - Layout - ReportLabel PaymentTerms_lbl</note>
+        </trans-unit>
+        <trans-unit id="Report 928505122 - ReportLabel 2457438538" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Quantity</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Invoice - Layout - ReportLabel Quantity_lbl</note>
+        </trans-unit>
+        <trans-unit id="Report 928505122 - ReportLabel 942302857" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Rate</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Invoice - Layout - ReportLabel Rate_lbl</note>
+        </trans-unit>
+        <trans-unit id="Report 928505122 - ReportLabel 3659740038" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shipment Method</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Invoice - Layout - ReportLabel ShipmentMethod_lbl</note>
+        </trans-unit>
+        <trans-unit id="Report 928505122 - ReportLabel 1095559464" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sr.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Invoice - Layout - ReportLabel Sr_lbl</note>
+        </trans-unit>
+        <trans-unit id="Report 928505122 - ReportLabel 2489552813" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Total Amount</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Invoice - Layout - ReportLabel TotalAmount_lbl</note>
+        </trans-unit>
+        <trans-unit id="Report 928505122 - ReportLabel 1121544501" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Total Invoice Discount</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Invoice - Layout - ReportLabel TotalInvoiceDiscount_lbl</note>
+        </trans-unit>
+        <trans-unit id="Report 928505122 - ReportLabel 1505539016" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Total Line Discount</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Invoice - Layout - ReportLabel TotalLineDiscount_lbl</note>
+        </trans-unit>
+        <trans-unit id="Report 928505122 - ReportLabel 793098919" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Total Payable</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Invoice - Layout - ReportLabel TotalPayable_lbl</note>
+        </trans-unit>
+        <trans-unit id="Report 928505122 - ReportLabel 581750446" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Unit of Measure</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Invoice - Layout - ReportLabel UnitofMeasure_lbl</note>
+        </trans-unit>
+        <trans-unit id="Report 928505122 - Control 3846547732 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the number of copies to print for this document.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Invoice - Layout - Control NoOfCopiess - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Report 928505122 - Control 3846547732 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No of Copies</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Invoice - Layout - Control NoOfCopiess - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 928505122 - ReportLayout 2963567469 - Property 2166945456" size-unit="char" translate="yes" xml:space="preserve">
+          <source>List of item show</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Invoice - Layout - ReportLayout NestedReport - Property Summary</note>
+        </trans-unit>
+        <trans-unit id="Report 928505122 - ReportLayout 2963567469 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Invoice Default</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Invoice - Layout - ReportLayout NestedReport - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 928505122 - ReportLayout 3643396275 - Property 2166945456" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Invoice Pactical</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Invoice - Layout - ReportLayout NestedReportList - Property Summary</note>
+        </trans-unit>
+        <trans-unit id="Report 928505122 - ReportLayout 3643396275 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Invoice Pactical</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Invoice - Layout - ReportLayout NestedReportList - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 80541732 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Multiple Line report</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Multiple Line report - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 2815991175 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>QR Report</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report QR Report - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1315427224 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sales Header Order Quote Excel</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Sales Header Order Quote Excel - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1315427224 - NamedType 2869310181" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Document type</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Sales Header Order Quote Excel - NamedType DocumentTypeCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1315427224 - NamedType 2985640992" size-unit="char" translate="yes" xml:space="preserve">
+          <source>SalesHeader_Order_Quote</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Sales Header Order Quote Excel - NamedType ExcelFileNameLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1315427224 - NamedType 1292293871" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Sales Header Order Quote Excel - NamedType NoCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1315427224 - NamedType 692128608" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Order</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Sales Header Order Quote Excel - NamedType OrderSheetNameLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1315427224 - NamedType 2416819380" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Quote</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Sales Header Order Quote Excel - NamedType QuoteSheetNameLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1315427224 - NamedType 3337055126" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sales Header Export</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Sales Header Order Quote Excel - NamedType ReportCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 2132262788 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sales Order Doc Report</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Sales Order Doc Report - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Query 1136406863 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customer Sales Orders By City</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Query Customer Sales Orders By City - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Query 2612041942 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Item Ledger Qty By Location</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Query Item Ledger Qty By Location - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Query 2846586319 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Vendor Ledger Amount By Posting Group</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Query Vendor Ledger Amt By Group - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="XmlPort 2579013950 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customer Excel Import Export</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">XmlPort Customer Excel Import Export - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1647737354 - Action 3918018437 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 523354100">
+          <source>Customer Excel</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Customer Card Approval Ext - Action Customer Excel - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1647737354 - Action 3149819937 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 523354100">
+          <source>Export the selected customer to an Excel-friendly CSV file.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Customer Card Approval Ext - Action ExportCustomerExcel - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1647737354 - Action 3149819937 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 523354100">
+          <source>Export Customer</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Customer Card Approval Ext - Action ExportCustomerExcel - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1647737354 - Action 3474378538 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 523354100">
+          <source>Import customers from an Excel-friendly CSV file.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Customer Card Approval Ext - Action ImportCustomerExcel - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1647737354 - Action 3474378538 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 523354100">
+          <source>Import Customers</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Customer Card Approval Ext - Action ImportCustomerExcel - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1647737354 - Action 1499214308 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 523354100">
+          <source>Customer Status</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Customer Card Approval Ext - Action Customer Status - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1647737354 - Action 3366416783 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 523354100">
+          <source>Set the customer approval status to Released.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Customer Card Approval Ext - Action ReleaseCustomer - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1647737354 - Action 3366416783 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 523354100">
+          <source>Release</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Customer Card Approval Ext - Action ReleaseCustomer - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1647737354 - Action 1978380505 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 523354100">
+          <source>Set the customer approval status back to Open.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Customer Card Approval Ext - Action ReopenCustomer - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1647737354 - Action 1978380505 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 523354100">
+          <source>Reopen</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Customer Card Approval Ext - Action ReopenCustomer - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1647737354 - Action 1588344466 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 523354100">
+          <source>Run the AL TryFunction error handling demo for the selected customer.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Customer Card Approval Ext - Action TryCatchErrorHandlingDemo - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1647737354 - Action 1588344466 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 523354100">
+          <source>Try Error Handling</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Customer Card Approval Ext - Action TryCatchErrorHandlingDemo - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1647737354 - Control 1878856189 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 523354100">
+          <source>Specifies the approval status for the customer.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Customer Card Approval Ext - Control Approval Status - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 3190427154 - Field 1878856189 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1994964448">
+          <source>Approval Status</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Customer Approval Status Ext - Field Approval Status - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 1442219320 - Field 1160835642 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 558353423">
+          <source>QR Code</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Trasnfer Line Ext - Field QR Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 3223395882 - Field 1878856189 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1936001480">
+          <source>Approval Status</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Vendor Approval Status Ext - Field Approval Status - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 2546728609 - EnumValue 4259830144 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Open</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Customer Approval Status - EnumValue Open - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 2546728609 - EnumValue 1487485508 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Pending Approval</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Customer Approval Status - EnumValue Pending Approval - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 2546728609 - EnumValue 4020758431 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Released</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Customer Approval Status - EnumValue Released - Property Caption</note>
+        </trans-unit>
+      </group>
+    </body>
+  </file>
+</xliff>
